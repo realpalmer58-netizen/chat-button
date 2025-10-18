@@ -1,0 +1,38 @@
+body{ background: linear-gradient(90deg, hsl(303, 98%, 50%), #0fe1f0);
+}
+
+h1{
+  
+    font-family:  Arial, Helvetica, sans-serif;
+text-align: center;
+}
+
+
+.btn{
+    background: transparent;
+    color: rgb(11, 246, 223);
+width: 300px;
+height: 100px;
+border-radius: 20px;
+padding:5px;
+font-size: 30px;
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+cursor: pointer;
+
+}
+.btn:hover{
+    box-shadow: 3px 3px 60px 60px rgb(245, 241, 7);
+    background: linear-gradient(90deg,rgb(245, 51, 51),rgb(74, 74, 237));
+    transition: 1s ease-in-out;
+    color: antiquewhite;
+    opacity: 0.7;
+    transform: scale(1.0)translate3d(2;
+}
+.btn:active{
+    background-color:rgb(232, 11, 239) ;
+    color: black;
+    transition: 0.1s;
+}
